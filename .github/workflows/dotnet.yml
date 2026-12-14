@@ -41,7 +41,7 @@ jobs:
         run: dotnet pack ./AssetRipper.IO.Endian/AssetRipper.IO.Endian.csproj --configuration Release --no-build --output ./artifacts
 
       - name: Upload NuGet Packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: NuGet-Packages
           path: ./artifacts/*.nupkg
