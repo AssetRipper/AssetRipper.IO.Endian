@@ -8,7 +8,7 @@
 		<CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
 		<EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
 
-		<VersionPrefix>2.0.2</VersionPrefix>
+		<VersionPrefix>2.1.1</VersionPrefix>
 		<Copyright>Copyright © ds5678</Copyright>
 		<Authors>ds5678</Authors>
 		<RepositoryUrl>https://github.com/AssetRipper/AssetRipper.IO.Endian</RepositoryUrl>
