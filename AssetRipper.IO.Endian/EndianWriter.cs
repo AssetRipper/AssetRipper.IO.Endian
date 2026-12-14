@@ -383,6 +383,21 @@ public class EndianWriter : BinaryWriter
 		}
 	}
 
+	public void WriteArray(ReadOnlySpan<Utf8String> buffer)
+	{
+		Write(buffer.Length);
+
+		for (int i = 0; i < buffer.Length; i++)
+		{
+			Utf8String str = buffer[i];
+			Write(str);
+		}
+		if (IsAlignArray)
+		{
+			AlignStream();
+		}
+	}
+
 	public void WriteEndian<T>(T value) where T : IEndianWritable
 	{
 		value.Write(this);
